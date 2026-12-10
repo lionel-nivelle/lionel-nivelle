@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @lionel-nivelle
 - 👀 I’m interested in ... "many things"
-- i'am only 64 <born 57> i did maths & electronics studies ,
+- i'am only 69 soon 70  <born 57> i did maths & electronics studies ,
 - & pedagogic studies ,robotic & animations .
 - i was tv/ radio repairer & still repairing old stuffs , obsolet suffs 
 - 🌱 I’m currently learning ... arduino for fun (generate analog signals to drive circuits)
